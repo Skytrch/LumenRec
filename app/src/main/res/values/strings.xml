@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lumen Rec</string>
+    <string name="shortcut_record">Gravar agora</string>
+    <string name="fgs_special_use_reason">Botão flutuante para controlar a gravação de tela sobre outros apps</string>
+</resources>
